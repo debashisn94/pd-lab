@@ -34,6 +34,11 @@
   ],
   "redirects": [
     {
+      "source": "/t/paint-by-numbers/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/t/paint-by-numbers",
       "destination": "/",
       "permanent": true
